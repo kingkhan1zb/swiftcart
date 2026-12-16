@@ -6,7 +6,7 @@
 [![Tailwind](https://img.shields.io/badge/Tailwind-v4-06B6D4?logo=tailwindcss)](https://tailwindcss.com)
 [![CI](https://github.com/kingkhan1zb/swiftcart/actions/workflows/ci.yml/badge.svg)](https://github.com/kingkhan1zb/swiftcart/actions/workflows/ci.yml)
 
-**Live:** _(pending deployment)_
+**Live:** https://swiftcart-jade.vercel.app
 **Repo:** https://github.com/kingkhan1zb/swiftcart
 
 A complete e-commerce storefront plus admin dashboard: catalog, variants, cart, coupons, test checkout, orders and inventory.
